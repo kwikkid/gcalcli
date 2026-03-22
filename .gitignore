@@ -1,0 +1,10 @@
+node_modules/
+dist/
+credentials.json
+data/
+.DS_Store
+.mcp.json
+config.json
+brainstorms/
+docs/
+.claude/

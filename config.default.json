@@ -1,0 +1,6 @@
+{
+  "readingWindows": [
+    { "hour": 5, "minute": 30, "durationMinutes": 30 },
+    { "hour": 10, "minute": 0, "durationMinutes": 30 }
+  ]
+}
